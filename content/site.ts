@@ -1,6 +1,7 @@
 /*
  * SITE CONTENT: the only file to edit for words and links.
- * Copy comes from the previous version of the portfolio and is kept as is.
+ * Facts come only from the brief: name, role (programmatore/designer), the FABALOUS project
+ * (Talent Garden), the bachelor's in Scienze e Tecnologie Informatiche and the Talent Garden master.
  * Everything marked PLACEHOLDER must be replaced before you share the site widely.
  */
 
@@ -8,60 +9,55 @@ export const person = {
   name: 'Riccardo Santarossa',
   firstName: 'Riccardo',
   lastName: 'Santarossa',
-  city: 'Milan',
-  positioning: 'Designer who can build.',
-  intro: 'Visual design and branding, from Milan. Formerly a data engineer, so the thing gets built, too.',
-  linkedin: 'https://www.linkedin.com/in/riccardo-santarossa',
+  positioning: 'Programmatore e designer.',
+  intro: 'Una triennale in informatica, un master in branding e visual design. Il codice e il design, nella stessa persona.',
   // PLACEHOLDER: replace with your real address
-  email: 'hello@example.com',
+  email: 'ciao@example.com',
 };
 
 export const rows = {
-  heading: 'I started in the rows.',
-  body: 'A degree in computer science, then about two years as a data engineer: pipelines, schemas, jobs that ran at 3 a.m. and were not allowed to fail.',
-  aside: 'Good training for caring about things nobody looks at.',
+  heading: 'Ho iniziato dal codice.',
+  body: 'Laurea triennale in Scienze e Tecnologie Informatiche. Prima di disegnare le cose, capire come funzionano.',
+  aside: 'Il lato tecnico non è un hobby: è il punto di partenza.',
 };
 
 export const turn = {
-  sentence:
-    'Somewhere between the hundredth table and the thousandth dashboard, I got curious about the part people actually see.',
+  sentence: 'Poi il Master in Branding e Visual Design di Talent Garden: la parte che le persone vedono davvero.',
 };
 
 export const craft = {
-  heading: 'What I do now',
+  heading: 'Cosa faccio',
   items: [
-    { word: 'Identity', text: 'Marks, colour and type that still hold up at sixteen pixels.' },
-    { word: 'Layout', text: 'Grids, posters, editorial pages. Hierarchy before decoration.' },
-    { word: 'Code', text: 'Sites and prototypes I build myself, so the design survives the browser.' },
-    { word: 'Systems', text: 'Tokens, rules, documentation. The quiet part that keeps a brand in one piece.' },
+    { word: 'Codice', text: 'Siti e prototipi in codice, così il design arriva intatto nel browser.' },
+    { word: 'Brand', text: 'Identità visive: marchio, colore, tipografia.' },
+    { word: 'Visual', text: 'Layout e gerarchia prima della decorazione.' },
+    { word: 'Sistemi', text: 'Regole e token che tengono insieme un brand.' },
   ],
 };
 
 /*
- * PLACEHOLDER: no case studies yet. Each slot is shown as a placeholder on the page.
- * Replace `title`, `kind`, `summary`, set `placeholder: false` and add `href` when a case study exists.
+ * FABALOUS is the only project in the brief. Its case study is not written yet.
+ * When it is: update `summary`, add `href`. New projects go in the same list.
  */
 export const work = {
-  heading: 'Selected work',
-  note: 'Case studies in preparation. The slots below are placeholders.',
+  heading: 'Progetti',
+  note: 'Case study in preparazione.',
   projects: [
-    { title: 'Identity project', kind: 'Branding', summary: 'Case study in preparation.', href: '', placeholder: true },
-    { title: 'Editorial project', kind: 'Layout and type', summary: 'Case study in preparation.', href: '', placeholder: true },
-    { title: 'Web build', kind: 'Design and code', summary: 'Case study in preparation.', href: '', placeholder: true },
+    { title: 'FABALOUS', kind: 'Progetto Talent Garden', summary: 'Case study in preparazione.', href: '', placeholder: false },
   ],
 };
 
 export const route = {
-  heading: 'The route so far',
+  heading: 'Il percorso',
   stops: [
-    { title: 'Computer science', text: 'A degree in it. Algorithms, databases, and an early suspicion that the interface was the interesting part.' },
-    { title: 'Data engineering', text: 'About two years of pipelines. I learned rigour, patience, and how much naming things matters.' },
-    { title: 'Visual design & branding', text: 'Now. Studying, drawing, shipping. Looking for a team, a master’s programme or a brand that needs both halves.' },
+    { title: 'Scienze e Tecnologie Informatiche', text: 'Laurea triennale. Il lato del codice.' },
+    { title: 'Branding e Visual Design', text: 'Master, Talent Garden. Il lato del design.' },
+    { title: 'Adesso', text: 'Programmatore e designer: le due metà nello stesso lavoro.' },
   ],
 };
 
 export const contact = {
-  big: 'hello',
-  line: 'Open to junior design roles, master’s programmes, and small brands or studios that need someone who can design it and build it.',
-  footer: 'Designed and built by Riccardo. Every visual on this page is code.',
+  big: 'ciao',
+  line: 'Per progetti, collaborazioni o due chiacchiere su codice e design.',
+  footer: 'Progettato e sviluppato da Riccardo Santarossa. Ogni elemento visivo di questa pagina è codice.',
 };

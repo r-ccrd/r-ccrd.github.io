@@ -14,8 +14,8 @@ const fraunces = Fraunces({
 const geist = Geist({ subsets: ['latin'], variable: '--font-geist', display: 'swap' });
 
 export const metadata: Metadata = {
-  title: `${person.name}, designer who can build`,
-  description: `${person.name}, ${person.city}. ${person.intro}`,
+  title: `${person.name}, programmatore e designer`,
+  description: `${person.name}. ${person.intro}`,
 };
 
 export const viewport: Viewport = { themeColor: '#efe7d6' };
@@ -25,7 +25,7 @@ const boot = `(function(){var d=document.documentElement;try{var m=localStorage.
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" data-mode="pro" className={`${fraunces.variable} ${geist.variable}`} suppressHydrationWarning>
+    <html lang="it" data-mode="pro" className={`${fraunces.variable} ${geist.variable}`} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: boot }} />
       </head>
