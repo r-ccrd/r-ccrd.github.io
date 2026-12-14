@@ -8,9 +8,9 @@ export function Bar({ base = '' }: { base?: string }) {
       <a className="bar-name" href={`${base}#top`}>
         {person.name}
       </a>
-      <nav className="bar-nav" aria-label="Main">
-        <a href={`${base}#work`}>Work</a>
-        <a href={`${base}#contact`}>Contact</a>
+      <nav className="bar-nav" aria-label="Principale">
+        <a href={`${base}#work`}>Progetti</a>
+        <a href={`${base}#contact`}>Contatti</a>
       </nav>
       <ModeToggle />
     </header>

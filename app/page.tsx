@@ -9,11 +9,11 @@ export default function Home() {
   return (
     <>
       <a className="skip" href="#work">
-        Skip to work
+        Vai ai progetti
       </a>
       <Bar />
       <main>
-        <section id="top" className="hero" aria-label="Introduction">
+        <section id="top" className="hero" aria-label="Introduzione">
           <h1 className="display hero-name">
             <span className="sr">{person.name}</span>
             <span aria-hidden="true">
@@ -30,7 +30,7 @@ export default function Home() {
             <div>
               <p className="hero-intro">{person.intro}</p>
               <a className="hero-cta" href="#work">
-                Work
+                Progetti
               </a>
             </div>
           </div>
@@ -48,7 +48,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section id="turn" className="section" aria-label="The turn">
+        <section id="turn" className="section" aria-label="La svolta">
           <div className="wrap">
             <p className="display turn-sentence">
               {turn.sentence.split(' ').map((w, i) => (
@@ -119,15 +119,7 @@ export default function Home() {
                 <li>
                   <a href={`mailto:${person.email}`}>{person.email}</a>
                 </li>
-                <li>
-                  <a href={person.linkedin} rel="me noopener" target="_blank">
-                    LinkedIn<span className="sr"> (opens in a new tab)</span>
-                  </a>
-                </li>
               </ul>
-              <p className="contact-city">
-                {person.name}, {person.city}
-              </p>
             </div>
           </div>
         </section>

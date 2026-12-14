@@ -13,12 +13,12 @@ export function ModeToggle() {
   };
 
   return (
-    <div className="toggle" role="group" aria-label="Site mode">
+    <div className="toggle" role="group" aria-label="Modalità del sito">
       <button type="button" aria-pressed={mode === 'pro'} onClick={() => pick('pro')}>
-        Pro
+        Codice
       </button>
       <button type="button" aria-pressed={mode === 'weird'} onClick={() => pick('weird')}>
-        Weird
+        Design
       </button>
     </div>
   );

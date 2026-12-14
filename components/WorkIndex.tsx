@@ -76,7 +76,7 @@ export function WorkIndex({ projects }: { projects: Project[] }) {
             </div>
           ))}
         </div>
-        <p className="preview-cap">{projects[active].placeholder ? 'Placeholder: no case study yet.' : projects[active].kind}</p>
+        <p className="preview-cap">{projects[active].placeholder ? 'Placeholder: case study non ancora pronto.' : projects[active].kind}</p>
       </div>
     </div>
   );

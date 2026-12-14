@@ -5,10 +5,10 @@ export default function NotFound() {
     <>
       <Bar base="/" />
       <main className="lost">
-        <h1 className="display lost-h">Not here.</h1>
-        <p>This page does not exist.</p>
+        <h1 className="display lost-h">Non è qui.</h1>
+        <p>Questa pagina non esiste.</p>
         <a className="hero-cta" href="/">
-          Back to the portfolio
+          Torna al portfolio
         </a>
       </main>
     </>

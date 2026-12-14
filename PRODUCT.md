@@ -24,7 +24,7 @@ Personal portfolio of Riccardo Santarossa. Primary action: look at the projects,
 
 ## Positioning
 
-"Designer who can build": a computer science degree and about two years as a data engineer, now moving into visual design and branding. The technical half is real, so designs survive implementation.
+"Programmatore e designer": a bachelor's in Scienze e Tecnologie Informatiche plus the Master in Branding e Visual Design at Talent Garden. Code and design in the same person.
 
 ## Operating Context
 
@@ -41,14 +41,14 @@ Visitors arrive from LinkedIn, a CV, an application or a referral, on desktop an
 
 - Palette: `#EFE7D6`, `#36454F`, `#C0532E`.
 - Typeface: Fraunces (variable).
-- A Pro/Weird mode toggle is part of the identity.
-- Voice, inferred from existing copy (`portfolio-wow/src/content.js`): short, dry, plain verbs, self-aware about the data-engineering past, no hype.
+- A mode toggle is part of the identity (internally pro/weird, labelled Codice/Design).
+- Voice: Italian, short, dry, plain verbs, no hype.
 
 ## Evidence on Hand
 
-- Facts: Riccardo Santarossa, Milan; computer science degree; ~2 years data engineer; transitioning to visual design and branding; LinkedIn `linkedin.com/in/riccardo-santarossa`.
-- No finished case studies, no testimonials, no client logos, no metrics. Project slots must be visibly marked placeholders, never invented projects.
-- E-mail: none provided; use an obvious placeholder on `example.com`.
+- Only these facts, from the owner's brief: Riccardo Santarossa; programmatore/designer; project FABALOUS (Talent Garden); bachelor's in Scienze e Tecnologie Informatiche; Master in Branding e Visual Design, Talent Garden.
+- Nothing else is to be added (no city, employers, dates, metrics, clients). FABALOUS case study not written yet.
+- E-mail: none provided; obvious placeholder on `example.com`.
 
 ## Product Principles
 
