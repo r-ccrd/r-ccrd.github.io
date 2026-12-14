@@ -1,16 +1,17 @@
-import { Bar } from '@/components/Bar';
+import Link from 'next/link';
+import { Split } from '@/components/Split';
+import { Json } from '@/components/Json';
 
 export default function NotFound() {
   return (
-    <>
-      <Bar base="/" />
-      <main className="lost">
-        <h1 className="display lost-h">Non è qui.</h1>
-        <p>Questa pagina non esiste.</p>
-        <a className="hero-cta" href="/">
-          Torna al portfolio
-        </a>
-      </main>
-    </>
+    <Split file="404.json" crumb="404" source={<Json data={{ errore: '404', pagina: 'non trovata' }} label="Errore" />}>
+      <section className="hero">
+        <h1 className="display">Non è qui.</h1>
+        <p className="lead">Questa pagina non esiste.</p>
+        <Link href="/" className="accent-link">
+          ← Torna alla home
+        </Link>
+      </section>
+    </Split>
   );
 }
